@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Charlie Murphy</title>
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../CSS/Personajes_individuales/d_act.css">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,30
+   0;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:
+   wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="body1">
+  <script src="../../JSS/temporada2.js"></script>
+    <div class="centrado" id="onload">
+      <div class="container_loading">
+         <div class="cubo">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+         </div>
+            <div class="loading">
+               <div>
+                  <h1 class="loadingmensaje">Loading</h1>
+                  <p class="puntos">. . .</p>
+               </div>
+            </div>
+      </div>
+   </div> 
+
+<br>
+<br>
+<div class="contenedor">
+   <a href="personajes.html" class="btn btn-4">Regresar</a>
+</div>
+
+<div class="wrapper">
+   <img src="../../actores/magif.gif" class="gifx">
+   <div class="text-box">
+      
+      <h2>Charlie Murphy</h2>
+      <p>
+                Charlie Murphy fue un comediante, actor y escritor estadounidense, reconocido por su 
+                talento cómico y su participación en el programa de comedia "Chappelle's Show". Nació 
+                el 12 de julio de 1959 en Nueva York, Estados Unidos, y era el hermano mayor del famoso
+                 comediante Eddie Murphy.
+                  <br><br>
+               Aunque Charlie Murphy comenzó su carrera como guardaespaldas y seguridad de su hermano 
+               Eddie, eventualmente incursionó en el mundo del entretenimiento por derecho propio. Su
+                gran oportunidad llegó cuando se unió al elenco de "Chappelle's Show", un programa de
+                 comedia creado por el comediante Dave Chappelle. En el programa, Murphy participó en 
+                 segmentos memorables como "Charlie Murphy's True Hollywood Stories", donde narraba 
+                 anécdotas hilarantes sobre su vida y sus encuentros con celebridades.
+                  <br><br>
+               Además de su trabajo en televisión, Charlie Murphy también tuvo una carrera en el cine,
+                apareciendo en películas como "CB4", "Mo' Better Blues" y "Harlem Nights". También prestó 
+                su voz para personajes en programas de animación como "The Boondocks" y "Black Dynamite".
+                  <br><br>
+               Su estilo único y su capacidad para contar historias lo convirtieron en un favorito entre 
+               los fans de la comedia. Trágicamente, Charlie Murphy falleció el 12 de abril de 2017, a 
+               la edad de 57 años, debido a complicaciones relacionadas con la leucemia. A pesar de su 
+               partida prematura, su legado en el mundo del entretenimiento perdura a través de su trabajo 
+               y su influencia en la comedia contemporánea.
+      </p>
+     
+   </div>
+   
+</div>
+
+
+<div class="container">
+   <div class="slider">
+      <div class="slides" style="--img:url(../../actores/ma1.jpg)">
+         <!-- 6 -->
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/ma2.jpg)">
+         <!-- 1 -->
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/ma3.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/ma4.jpg)">
+       
+      </div>
+      <div class="slides" style="--img:url(../../actores/ma5.jpg)">
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/ma6.jpg)">
+         
+      </div>
+   </div>
+   <div class="buttons">
+      <span class="prev"></span>
+      <span class="next"></span>
+   </div>
+ </div>
+
+ <script>
+   let next = document.querySelector('.next');
+         let prev = document.querySelector('.prev');
+         let slider = document.querySelector('.slider');
+
+         next.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.appendChild(slides[0]);
+
+            })
+
+         prev.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.prepend(slides[slides.length - 1]);
+
+            })
+ </script>
+
+
+
+
+<div></div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> 
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+ </body>
+ </html> 

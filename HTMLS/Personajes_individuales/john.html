@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Pablo Schreiber</title>
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../CSS/Personajes_individuales/d_act.css">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,30
+   0;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:
+   wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="body1">
+  <script src="../../JSS/temporada2.js"></script>
+    <div class="centrado" id="onload">
+      <div class="container_loading">
+         <div class="cubo">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+         </div>
+            <div class="loading">
+               <div>
+                  <h1 class="loadingmensaje">Loading</h1>
+                  <p class="puntos">. . .</p>
+               </div>
+            </div>
+      </div>
+   </div> 
+
+<br>
+<br>
+<div class="contenedor">
+   <a href="personajes.html" class="btn btn-4">Regresar</a>
+</div>
+
+<div class="wrapper">
+   <img src="../../actores/jefe.gif" class="gifx">
+   <div class="text-box">
+      
+      <h2> Pablo Schreiber</h2>
+      <p>
+         Pablo Schreiber es un actor canadiense-estadounidense nacido el 26 de abril de 1978 en Ymir, 
+         Columbia Británica, Canadá. Es conocido por su versatilidad en una variedad de géneros, desde 
+         dramas hasta comedias y thrillers. Su talento actoral lo ha llevado a destacar tanto en el cine
+          como en la televisión. <br> <br>
+
+         Schreiber proviene de una familia con raíces en el mundo del entretenimiento. Su madre, Lorraine
+          Reaveley, es una psicóloga y su padre, Tell Schreiber, es un actor y director teatral. Además,
+           es medio hermano del actor Liev Schreiber. <br> <br>
+
+         Comenzó su carrera actoral en el teatro, participando en diversas producciones tanto en Broadway
+          como en off-Broadway. Su debut en el cine llegó en 2001 con la película "Bubble Boy". A partir de
+          entonces, ha aparecido en numerosas películas, entre las que se incluyen "The Manchurian Candidate",
+           "Vicky Cristina Barcelona", "The Lords of Salem" y "Den of Thieves". <br><br>
+
+         Sin embargo, es en la televisión donde Schreiber ha alcanzado una mayor notoriedad. Interpretó el 
+         papel de Nick Sobotka en la aclamada serie de HBO "The Wire", que le valió reconocimiento por su 
+         actuación. Posteriormente, protagonizó otros proyectos televisivos destacados como "Lights Out",
+          "Weeds" y "Orange Is the New Black". <br> <br>
+
+         Uno de sus papeles más conocidos es el de George 'Pornstache' Mendez en "Orange Is the New Black", 
+         por el que recibió elogios de la crítica y varios premios y nominaciones. Recientemente, ha ganado 
+         aún más popularidad por su interpretación del sargento Ray Holt en la serie "American Gods". <br> <br>
+
+         Pablo Schreiber es reconocido por su compromiso con cada personaje que interpreta, así como por su 
+         habilidad para aportar profundidad y autenticidad a sus actuaciones. Su versatilidad y talento continúan 
+         consolidándolo como uno de los actores más destacados de la industria del entretenimiento. <br> <br>
+      </p>
+     
+   </div>
+   
+</div>
+
+
+<div class="container">
+   <div class="slider">
+      <div class="slides" style="--img:url(../../actores/jefe1.jpg)">
+         <!-- 6 -->
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/jefe2.jpg)">
+         <!-- 1 -->
+         <div class="cont">
+           
+         </div>
+      </div>
+      <div class="slides" style="--img:url(../../actores/jefe3.jpg)">
+      
+      </div>
+      <div class="slides" style="--img:url(../../actores/jefe4.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/jefe5.jpg)">
+       
+      </div>
+      <div class="slides" style="--img:url(../../actores/jefe6.jpg)">
+         
+      </div>
+   </div>
+   <div class="buttons">
+      <span class="prev"></span>
+      <span class="next"></span>
+   </div>
+ </div>
+
+ <script>
+   let next = document.querySelector('.next');
+         let prev = document.querySelector('.prev');
+         let slider = document.querySelector('.slider');
+
+         next.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.appendChild(slides[0]);
+
+            })
+
+         prev.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.prepend(slides[slides.length - 1]);
+
+            })
+ </script>
+
+
+
+
+<div></div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> 
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+ </body>
+ </html>

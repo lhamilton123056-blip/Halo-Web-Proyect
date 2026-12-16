@@ -1,1 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Cristina Rodlo</title>
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../CSS/Personajes_individuales/d_act.css">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,30
+   0;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:
+   wght@700;800;900&display=swap" rel="stylesheet">
+</head>
 
+<body class="body1">
+  <script src="../../JSS/temporada2.js"></script>
+    <div class="centrado" id="onload">
+      <div class="container_loading">
+         <div class="cubo">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+         </div>
+            <div class="loading">
+               <div>
+                  <h1 class="loadingmensaje">Loading</h1>
+                  <p class="puntos">. . .</p>
+               </div>
+            </div>
+      </div>
+   </div> 
+
+<br>
+<br>
+<div class="contenedor">
+   <a href="personajes.html" class="btn btn-4">Regresar</a>
+</div>
+
+<div class="wrapper">
+   <img src="../../actores/perez.gif" class="gifx">
+   <div class="text-box">
+      
+      <h2>Cristina Rodlo</h2>
+      <p>
+         
+            Cristina Rodlo es una talentosa actriz mexicana conocida por su versatilidad y 
+            habilidad para interpretar una variedad de roles tanto en cine como en televisión.
+             Nació el 21 de diciembre de 1990 en Tampico, Tamaulipas, México.
+               <br><br>
+            Rodlo inició su carrera actoral en México, participando en diversas producciones 
+            teatrales y programas de televisión. Su talento pronto llamó la atención de la industria
+             del entretenimiento y comenzó a obtener papeles en películas mexicanas e internacionales.
+               <br><br>
+            Una de las primeras películas internacionales en las que participó fue "The Condemned 2"
+             (2015), donde interpretó a la esposa del personaje principal. Sin embargo, fue su actuación
+              en la serie de televisión "Too Old to Die Young" (2019), creada por Nicolas Winding Refn, 
+              lo que la llevó a ganar reconocimiento a nivel internacional. En la serie, Rodlo interpretó a 
+              Yaritza, un personaje complejo y misterioso que la mostró como una actriz talentosa y versátil.
+               <br><br>
+            Además de su trabajo en la pantalla, Cristina Rodlo también ha participado en proyectos teatrales
+            y ha demostrado su compromiso con su oficio a través de una variedad de roles desafiantes. 
+            Su dedicación y talento la han convertido en una figura destacada en la industria del entretenimiento,
+             y su futuro en la actuación parece prometedor.
+      </p>
+     
+   </div>
+   
+</div>
+
+
+<div class="container">
+   <div class="slider">
+      <div class="slides" style="--img:url(../../actores/cris1.jpg)">
+         <!-- 6 -->
+      
+      </div>
+      <div class="slides" style="--img:url(../../actores/cris2.jpg)">
+         <!-- 1 -->
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/cris3.jpg)">
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/cris4.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/cris5.jpg)">
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/cris6.jpg)">
+         
+      </div>
+   </div>
+   <div class="buttons">
+      <span class="prev"></span>
+      <span class="next"></span>
+   </div>
+ </div>
+
+ <script>
+   let next = document.querySelector('.next');
+         let prev = document.querySelector('.prev');
+         let slider = document.querySelector('.slider');
+
+         next.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.appendChild(slides[0]);
+
+            })
+
+         prev.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.prepend(slides[slides.length - 1]);
+
+            })
+ </script>
+
+
+
+
+<div></div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> 
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+ </body>
+ </html> 

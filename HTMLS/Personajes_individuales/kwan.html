@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Yerin Ha</title>
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../CSS/Personajes_individuales/d_act.css">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,30
+   0;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:
+   wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="body1">
+  <script src="../../JSS/temporada2.js"></script>
+    <div class="centrado" id="onload">
+      <div class="container_loading">
+         <div class="cubo">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+         </div>
+            <div class="loading">
+               <div>
+                  <h1 class="loadingmensaje">Loading</h1>
+                  <p class="puntos">. . .</p>
+               </div>
+            </div>
+      </div>
+   </div> 
+
+<br>
+<br>
+<div class="contenedor">
+   <a href="personajes.html" class="btn btn-4">Regresar</a>
+</div>
+
+<div class="wrapper">
+   <img src="../../actores/kagif.gif" class="gifx">
+   <div class="text-box">
+      
+      <h2>Yerin Ha</h2>
+      <p>
+         
+               Yerin Ha es una actriz surcoreana conocida por su talento y versatilidad en la actuación.
+                Nacida el 26 de octubre de 1995 en Corea del Sur, Ha inició su carrera artística como
+                 actriz en 2018 y desde entonces ha destacado en diversos proyectos en la industria del 
+                 entretenimiento.
+                  <br><br>
+               Aunque no hay mucha información disponible sobre sus primeros años de vida y educación, 
+               Ha ha ganado reconocimiento por su participación en dramas de televisión y películas surcoreanas.
+                Uno de sus roles más destacados fue en el popular drama televisivo "Melo Is My Nature" 
+                (también conocido como "Be Melodramatic"), donde interpretó a una de las protagonistas 
+                principales, una joven y talentosa guionista.
+                  <br><br>
+               Además de su trabajo en la televisión, Yerin Ha también ha incursionado en el cine, participando 
+               en películas que abordan una variedad de géneros y temas. Su habilidad para dar vida a personajes
+                complejos y su capacidad para transmitir emociones sutiles han sido elogiadas por la crítica y el
+                 público por igual.
+                  <br><br>
+               A pesar de su corta carrera, Yerin Ha ha demostrado un gran potencial y ha dejado una impresión 
+               duradera en la industria del entretenimiento de Corea del Sur. Con su dedicación y talento, es
+                probable que continúe cosechando éxitos y ganando admiradores en el futuro.
+      </p>
+     
+   </div>
+   
+</div>
+
+
+<div class="container">
+   <div class="slider">
+      <div class="slides" style="--img:url(../../actores/ka1.jpg)">
+         <!-- 6 -->
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/ka2.jpg)">
+         <!-- 1 -->
+      
+      </div>
+      <div class="slides" style="--img:url(../../actores/ka3.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/ka4.png)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/ka5.jpg)">
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/ka6.jpg)">
+       
+      </div>
+   </div>
+   <div class="buttons">
+      <span class="prev"></span>
+      <span class="next"></span>
+   </div>
+ </div>
+
+ <script>
+   let next = document.querySelector('.next');
+         let prev = document.querySelector('.prev');
+         let slider = document.querySelector('.slider');
+
+         next.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.appendChild(slides[0]);
+
+            })
+
+         prev.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.prepend(slides[slides.length - 1]);
+
+            })
+ </script>
+
+
+
+
+<div></div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> 
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+ </body>
+ </html> 

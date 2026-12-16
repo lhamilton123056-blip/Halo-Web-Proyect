@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Joseph Morgan</title>
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../CSS/Personajes_individuales/d_act.css">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,30
+   0;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:
+   wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="body1">
+  <script src="../../JSS/temporada2.js"></script>
+    <div class="centrado" id="onload">
+      <div class="container_loading">
+         <div class="cubo">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+         </div>
+            <div class="loading">
+               <div>
+                  <h1 class="loadingmensaje">Loading</h1>
+                  <p class="puntos">. . .</p>
+               </div>
+            </div>
+      </div>
+   </div> 
+
+<br>
+<br>
+<div class="contenedor">
+   <a href="../personajes.html" class="btn btn-4">Regresar</a>
+</div>
+
+<div class="wrapper">
+   <img src="../../actores/jagif.gif" class="gifx">
+   <div class="text-box">
+      
+      <h2>Joseph Morgan</h2>
+      <p>
+                  Joseph Morgan es un actor británico conocido por su papel como 
+                  Klaus Mikaelson en la serie de televisión "The Vampire Diaries" y su 
+                  spin-off "The Originals". Nació el 16 de mayo de 1981 en Londres, Reino Unido.
+                  <br><br>
+                  Comenzó su carrera actoral en el teatro y la televisión británica antes
+                   de obtener reconocimiento internacional por su interpretación del carismático
+                   y complejo personaje de Klaus en "The Vampire Diaries". Su actuación cautivó 
+                   a los espectadores y le valió elogios de la crítica, lo que llevó a la creación
+                   de un spin-off centrado en su personaje, "The Originals".
+                        <br><br>
+                  En "The Originals", Morgan continuó explorando las capas de Klaus Mikaelson, un 
+                  vampiro milenario con una historia complicada y profundamente arraigada en el
+                   mundo sobrenatural. Su interpretación le ganó aún más admiradores y consolidó 
+                   su lugar como uno de los actores más destacados en el género de dramas sobrenaturales.
+                  <br>
+                  Además de su trabajo en televisión, Joseph Morgan ha participado en una variedad 
+                  de películas y otras series de televisión. Su talento actoral, combinado con su 
+                  presencia magnética en pantalla, lo ha convertido en un actor buscado en la industria 
+                  del entretenimiento.
+                  <br>
+                  Morgan también ha incursionado en la dirección y la producción, demostrando su
+                   versatilidad y su interés en explorar diferentes aspectos del mundo del cine y 
+                   la televisión.
+                  <br>
+                  Con su carisma, talento y dedicación a su oficio, Joseph Morgan continúa cautivando
+                   a audiencias en todo el mundo y dejando una marca indeleble en la industria del
+                    entretenimiento.
+      </p>
+     
+   </div>
+   
+</div>
+
+
+<div class="container">
+   <div class="slider">
+      <div class="slides" style="--img:url(../../actores/ja1.jpg)">
+         <!-- 6 -->
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/ja2.jpg)">
+         <!-- 1 -->
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/ja3.jpg)">
+   
+      </div>
+      <div class="slides" style="--img:url(../../actores/ja4.jpg)">
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/ja5.jpg)">
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/ja6.jpg)">
+        
+      </div>
+   </div>
+   <div class="buttons">
+      <span class="prev"></span>
+      <span class="next"></span>
+   </div>
+ </div>
+
+ <script>
+   let next = document.querySelector('.next');
+         let prev = document.querySelector('.prev');
+         let slider = document.querySelector('.slider');
+
+         next.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.appendChild(slides[0]);
+
+            })
+
+         prev.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.prepend(slides[slides.length - 1]);
+
+            })
+ </script>
+
+
+
+
+<div></div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> 
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+ </body>
+ </html> 

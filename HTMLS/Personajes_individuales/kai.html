@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title> Kate Kennedy</title>
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../CSS/Personajes_individuales/d_act.css">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,30
+   0;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:
+   wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="body1">
+  <script src="../../JSS/temporada2.js"></script>
+    <div class="centrado" id="onload">
+      <div class="container_loading">
+         <div class="cubo">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+         </div>
+            <div class="loading">
+               <div>
+                  <h1 class="loadingmensaje">Loading</h1>
+                  <p class="puntos">. . .</p>
+               </div>
+            </div>
+      </div>
+   </div> 
+
+<br>
+<br>
+<div class="contenedor">
+   <a href="personajes.html" class="btn btn-4">Regresar</a>
+</div>
+
+<div class="wrapper">
+   <img src="../../actores/kaigif.gif" class="gifx">
+   <div class="text-box">
+      
+      <h2> Kate Kennedy</h2>
+      <p>
+         
+            Kate Kennedy es una actriz británica conocida por su trabajo en cine, televisión y
+             teatro. Aunque puede que no sea tan reconocida como algunas de las grandes estrellas
+              de Hollywood, ha dejado una marca significativa en la industria del entretenimiento 
+              con su talento y versatilidad.
+            <br><br>
+            Nacida y criada en el Reino Unido, Kate Kennedy ha cultivado una sólida carrera en la
+             actuación, demostrando su habilidad para interpretar una amplia gama de personajes. 
+             Comenzó su carrera en el teatro, participando en producciones tanto clásicas como 
+             contemporáneas en algunos de los teatros más prestigiosos de Londres.
+            <br><br>
+            Su talento pronto llamó la atención de la industria del cine y la televisión, lo que 
+            la llevó a conseguir roles en una variedad de proyectos. Ha aparecido en varias series
+             de televisión británicas, así como en películas independientes y de gran presupuesto.
+            <br>
+            Uno de sus roles más destacados puede ser en la exitosa serie de televisión "Downton 
+            Abbey", donde interpretó a un personaje recurrente durante varias temporadas. Su actuación
+             en la serie la ayudó a ganar reconocimiento y a establecerse como una actriz talentosa y
+              respetada en el Reino Unido.
+            <br>
+            Además de su trabajo en la pantalla, Kate Kennedy también ha participado en proyectos
+             teatrales tanto en el Reino Unido como en el extranjero. Su dedicación a su oficio y 
+             su habilidad para dar vida a personajes complejos la han convertido en una figura admirada
+              en la comunidad teatral.
+            <br>
+            Aunque quizás no sea una de las estrellas más famosas de la industria del entretenimiento, 
+            Kate Kennedy ha demostrado ser una actriz talentosa y versátil con una prometedora carrera
+            por delante. Su pasión por la actuación y su compromiso con su oficio la han convertido en
+             una artista a tener en cuenta en el futuro.
+      </p>
+     
+   </div>
+   
+</div>
+
+
+<div class="container">
+   <div class="slider">
+      <div class="slides" style="--img:url(../../actores/kai4.jpg)">
+         <!-- 6 -->
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/kai1.jpg)">
+         <!-- 1 -->
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/kai2.jpg)">
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/kai3.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/kai5.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/kai6.jpg)">
+         
+      </div>
+   </div>
+   <div class="buttons">
+      <span class="prev"></span>
+      <span class="next"></span>
+   </div>
+ </div>
+
+ <script>
+   let next = document.querySelector('.next');
+         let prev = document.querySelector('.prev');
+         let slider = document.querySelector('.slider');
+
+         next.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.appendChild(slides[0]);
+
+            })
+
+         prev.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.prepend(slides[slides.length - 1]);
+
+            })
+ </script>
+
+
+
+
+<div></div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> 
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+ </body>
+ </html> 
