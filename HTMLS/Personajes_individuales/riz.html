@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Natasha Culzac</title>
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../CSS/Personajes_individuales/d_act.css">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,30
+   0;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:
+   wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="body1">
+  <script src="../../JSS/temporada2.js"></script>
+    <div class="centrado" id="onload">
+      <div class="container_loading">
+         <div class="cubo">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+         </div>
+            <div class="loading">
+               <div>
+                  <h1 class="loadingmensaje">Loading</h1>
+                  <p class="puntos">. . .</p>
+               </div>
+            </div>
+      </div>
+   </div> 
+
+<br>
+<br>
+<div class="contenedor">
+   <a href="personajes.html" class="btn btn-4">Regresar</a>
+</div>
+
+<div class="wrapper">
+   <img src="../../actores/rigif.gif" class="gifx">
+   <div class="text-box">
+      
+      <h2>Natasha Culzac</h2>
+      <p>
+            Natasha Culzac es una actriz británica conocida por su talento y versatilidad en la actuación.
+             Aunque no hay mucha información disponible sobre su vida personal, ha destacado en la escena 
+             actoral por su notable trabajo en cine y televisión.
+            <br> <br>
+            Culzac ha participado en una variedad de producciones, tanto en el ámbito cinematográfico como en
+            televisión. Uno de sus roles más destacados fue en la popular serie de televisión "The Witcher",
+             basada en la serie de libros del mismo nombre de Andrzej Sapkowski. En la primera temporada de "The Witcher", Culzac interpretó a la Matriarca, un personaje misterioso y poderoso que dejó una impresión duradera en los espectadores.
+             <br> <br>
+            Además de su trabajo en televisión, Culzac ha incursionado en el cine. Aunque su carrera está en 
+            ascenso, ha demostrado su capacidad para adaptarse a una variedad de géneros y personajes, lo que 
+            la convierte en una figura prometedora en la industria del entretenimiento.
+            <br> <br>
+            A pesar de su relativa reciente llegada al mundo del espectáculo, Natasha Culzac ha dejado una 
+            impresión duradera con su talento y presencia en pantalla, y es una actriz a tener en cuenta en 
+            el futuro.
+      </p>
+     
+   </div>
+   
+</div>
+
+
+<div class="container">
+   <div class="slider">
+      <div class="slides" style="--img:url(../../actores/ri1.jpg)">
+         <!-- 6 -->
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/ri2.jpg)">
+         <!-- 1 -->
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/ri3.jpg)">
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/ri4.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/ri5.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/ri6.jpg)">
+         
+      </div>
+   </div>
+   <div class="buttons">
+      <span class="prev"></span>
+      <span class="next"></span>
+   </div>
+ </div>
+
+ <script>
+   let next = document.querySelector('.next');
+         let prev = document.querySelector('.prev');
+         let slider = document.querySelector('.slider');
+
+         next.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.appendChild(slides[0]);
+
+            })
+
+         prev.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.prepend(slides[slides.length - 1]);
+
+            })
+ </script>
+
+
+
+
+<div></div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> 
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+ </body>
+ </html> 

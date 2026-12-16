@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Bentley Kalu</title>
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../CSS/Personajes_individuales/d_act.css">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,30
+   0;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:
+   wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="body1">
+  <script src="../../JSS/temporada2.js"></script>
+    <div class="centrado" id="onload">
+      <div class="container_loading">
+         <div class="cubo">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+         </div>
+            <div class="loading">
+               <div>
+                  <h1 class="loadingmensaje">Loading</h1>
+                  <p class="puntos">. . .</p>
+               </div>
+            </div>
+      </div>
+   </div> 
+
+<br>
+<br>
+<div class="contenedor">
+   <a href="personajes.html" class="btn btn-4">Regresar</a>
+</div>
+
+<div class="wrapper">
+   <img src="../../actores/vagif.gif" class="gifx">
+   <div class="text-box">
+      
+      <h2>Bentley Kalu</h2>
+      <p>
+            Bentley Kalu es un actor y especialista en cine británico, conocido 
+            por su versatilidad en una variedad de géneros, así como por su habilidad
+             para realizar escenas de acción impresionantes. Nacido en Londres, Inglaterra,
+              Kalu ha construido una carrera sólida tanto en actuación como en especialización 
+              en escenas de riesgo.
+               <br><br>
+            Comenzó su carrera como especialista en cine, participando en numerosas
+             producciones donde demostró su destreza en acrobacias y escenas de acción.
+              Su pasión por el cine lo llevó a explorar también el mundo de la actuación, 
+              donde rápidamente demostró su talento y versatilidad.
+            <br><br>
+            Kalu ha aparecido en una variedad de producciones tanto en cine como en televisión.
+             Ha participado en películas de gran presupuesto, interpretando roles secundarios
+              y a menudo desempeñando el papel de villano o personajes de acción. Su presencia
+               en pantalla y su habilidad para realizar escenas físicamente exigentes lo han 
+               convertido en un actor solicitado en la industria.
+               <br>
+            Además de su trabajo en el cine, Kalu también ha incursionado en la televisión,
+             apareciendo en una serie de programas populares en el Reino Unido y en el extranjero.
+              Ha demostrado su versatilidad al interpretar una variedad de personajes, desde policías 
+              hasta criminales y soldados.
+               <br>
+            Fuera de su carrera en la actuación y las acrobacias, Bentley Kalu también es conocido 
+            por su compromiso con la comunidad y su trabajo para inspirar a jóvenes talentos a 
+            seguir sus sueños en la industria del entretenimiento. Es un ejemplo de determinación 
+            y dedicación, y su éxito en el mundo del cine y la televisión lo ha establecido como
+             una figura respetada en la industria.
+      </p>
+     
+   </div>
+   
+</div>
+
+
+<div class="container">
+   <div class="slider">
+      <div class="slides" style="--img:url(../../actores/va2.jpg)">
+         <!-- 6 -->
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/va1.jpg)">
+         <!-- 1 -->
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/va.3.jpg)">
+        
+      </div>
+      <div class="slides" style="--img:url(../../actores/va4.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/va5.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/va6.jpg)">
+         
+      </div>
+   </div>
+   <div class="buttons">
+      <span class="prev"></span>
+      <span class="next"></span>
+   </div>
+ </div>
+
+ <script>
+   let next = document.querySelector('.next');
+         let prev = document.querySelector('.prev');
+         let slider = document.querySelector('.slider');
+
+         next.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.appendChild(slides[0]);
+
+            })
+
+         prev.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.prepend(slides[slides.length - 1]);
+
+            })
+ </script>
+
+
+
+
+<div></div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> 
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+ </body>
+ </html> 
