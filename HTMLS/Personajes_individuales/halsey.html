@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Natascha McElhone</title>
+   <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+   <link rel="stylesheet" href="../../CSS/Personajes_individuales/d_act.css">
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,30
+   0;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:
+   wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body class="body1">
+  <script src="../../JSS/temporada2.js"></script>
+    <div class="centrado" id="onload">
+      <div class="container_loading">
+         <div class="cubo">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+         </div>
+            <div class="loading">
+               <div>
+                  <h1 class="loadingmensaje">Loading</h1>
+                  <p class="puntos">. . .</p>
+               </div>
+            </div>
+      </div>
+   </div> 
+
+<br>
+<br>
+<div class="contenedor">
+   <a href="personajes.html" class="btn btn-4">Regresar</a>
+</div>
+
+<div class="wrapper">
+   <img src="../../actores/halseygif.gif" class="gifx">
+   <div class="text-box">
+      
+      <h2>Natascha McElhone</h2>
+      <p>
+            
+            Natascha McElhone es una actriz británica nacida el 14 de diciembre de 1969 en 
+            Hampstead, Londres, Reino Unido. Es conocida por su talento y versatilidad en
+             una amplia gama de géneros, así como por su presencia en la pantalla y su capacidad
+              para dar vida a personajes complejos.
+            <br><br>
+            Comenzó su carrera actoral en el teatro, participando en producciones tanto en Londres
+            como en Nueva York. Su talento pronto llamó la atención de la industria del cine y la
+            televisión, lo que la llevó a conseguir roles destacados en una variedad de proyectos.
+            <br><br>
+            Una de sus primeras apariciones importantes en el cine fue en la película "Surviving 
+            Picasso" (1996), donde interpretó a Françoise Gilot, la amante y musa de Pablo Picasso.
+             Esta actuación le valió elogios de la crítica y la ayudó a establecerse como una actriz
+              talentosa y respetada en la industria cinematográfica.
+            <br>
+            McElhone también ha tenido un éxito notable en la televisión, protagonizando series como
+             "Californication", donde interpretó a Karen, el interés amoroso del personaje principal 
+             durante varias temporadas. Su actuación en la serie le valió una nominación al Globo de Oro.
+               <br>
+            Además de su trabajo en cine y televisión, Natascha McElhone ha participado en una variedad
+             de proyectos teatrales y ha trabajado en producciones en todo el mundo. Su dedicación a su
+             oficio y su habilidad para asumir una variedad de roles la han convertido en una figura 
+             respetada y admirada en la industria del entretenimiento.
+      </p>
+     
+   </div>
+   
+</div>
+
+
+<div class="container">
+   <div class="slider">
+      <div class="slides" style="--img:url(../../actores/halsey1.jpg)">
+         <!-- 6 -->
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/halsey2.jpg)">
+         <!-- 1 -->
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/halsey3.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/halsey4.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/halsey5.jpg)">
+         
+      </div>
+      <div class="slides" style="--img:url(../../actores/halsey6.jpg)">
+         
+      </div>
+   </div>
+   <div class="buttons">
+      <span class="prev"></span>
+      <span class="next"></span>
+   </div>
+ </div>
+
+ <script>
+   let next = document.querySelector('.next');
+         let prev = document.querySelector('.prev');
+         let slider = document.querySelector('.slider');
+
+         next.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.appendChild(slides[0]);
+
+            })
+
+         prev.addEventListener('click', function(){
+            let slides = document.querySelectorAll('.slides');
+            slider.prepend(slides[slides.length - 1]);
+
+            })
+ </script>
+
+
+
+
+<div></div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> 
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+ </body>
+ </html> 
