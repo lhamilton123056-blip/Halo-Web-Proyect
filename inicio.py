@@ -47,6 +47,44 @@ def temporada2():
 
 
 
+# personajes individuales
+
+@app.route("/halsey")
+def halsey():
+    return render_template("personajes_individuales/halsey.html")
+
+@app.route("/james")
+def james():
+    return render_template("personajes_individuales/james.html")
+
+@app.route("/john")
+def john():
+    return render_template("personajes_individuales/john.html")
+
+@app.route("/kai")
+def kai():
+    return render_template("personajes_individuales/kai.html")
+
+@app.route("/kwan")
+def kwan():
+    return render_template("personajes_individuales/kwan.html")
+
+@app.route("/make")
+def make():
+    return render_template("personajes_individuales/make.html")
+
+@app.route("/riz")
+def riz():
+    return render_template("personajes_individuales/riz.html")
+
+@app.route("/talia")
+def talia():
+    return render_template("personajes_individuales/talia.html")
+
+@app.route("/vannak")
+def vannak():
+    return render_template("personajes_individuales/vannak.html")
+
 # http://127.0.0.1:8000  para ir rápido y solo copiar y pegar xdxd
 if __name__ == "__main__":
     app.run(host='127.0.0.1', port=8000, debug=True)
