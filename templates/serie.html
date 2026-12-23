@@ -6,7 +6,7 @@
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title>Serie</title>
    <!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"> -->
-   <link rel="stylesheet" href="../CSS/serie.css">
+   <link rel="stylesheet" href="../static/css/serie.css">
    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,30
    0;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:
    wght@700;800;900&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
 <body class="s">
     {% extends "layouts/navegador.html" %}
     {% block content %}
-    {% endblock %}
+
 
     <section class="container1">
         <h2 class="neon-text">
@@ -44,7 +44,7 @@
             </p>
         </div>
         <div class="image1">
-            <img src="../imagenes/i1_s.jpg" class="imagen1">
+            <img src="../static/imagenes/i1_s.jpg" class="imagen1">
         </div>
     </section>
 
@@ -61,7 +61,7 @@
                     </p>
                 </div>
             <div class="image2">
-                <a href="temporada1.html"><img src="../imagenes/i1_s.jpg" class="imagen" ></a>
+                <a href="temporada1.html"><img src="../static/imagenes/i1_s.jpg" class="imagen" ></a>
                 
             </div>
         </section>
@@ -77,11 +77,11 @@
                     </p>
                 </div>
             <div class="image2">
-                    <a href="temporada2.html"><img src="../imagenes/t2.jpg" class="imagen" ></a>
+                    <a href="temporada2.html"><img src="../static/imagenes/t2.jpg" class="imagen" ></a>
             </div>
         </section>
     </div>
-
+    {% endblock %}
     <Script src="https://code.jquery.com/jquery-3.3.1.min.js"></Script>
     <script src="../JSS/serie.js"></script>
  </body>
