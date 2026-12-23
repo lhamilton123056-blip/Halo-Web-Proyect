@@ -30,8 +30,11 @@ def videojuegos():
 def registrarse():
     return render_template("registrarse.html")
 
+# personajes y actores
 
-
+@app.route("/Personajes")
+def personajes():
+    return render_template("personajes.html")
 
 
 # http://127.0.0.1:8000  para ir rápido y solo copiar y pegar xdxd
