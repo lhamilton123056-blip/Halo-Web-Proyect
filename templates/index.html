@@ -39,10 +39,10 @@
           <!-- <img src="imagenes/titulo.jpg" alt=""> -->
       </div>
       <nav>
-          <a href="principal.html" class="nav-link" >Principal</a>
-          <a href="serie.html" class="nav-link" >Serie</a>
-          <a href="videojuegos.html" class="nav-link" >Videojuegos</a>
-          <a href="registrarse.html">
+          <a href="{{ url_for('principal') }}" class="nav-link" >Principal</a>
+          <a href="{{ url_for('serie') }}" class="nav-link" >Serie</a>
+          <a href="{{ url_for('videojuegos') }}" class="nav-link" >Videojuegos</a>
+          <a href="{{ url_for('registrarse') }}">
               <button type="button" class="boton">Registrarse</button>
             </a>
       </nav>

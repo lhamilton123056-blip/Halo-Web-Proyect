@@ -9,6 +9,28 @@ app = flask.Flask(__name__)
 def home():
     return render_template("index.html")
 
+
+#HTML layouts
+@app.route("/Principal")
+def principal():
+    return render_template("principal.html")
+
+@app.route("/Serie")
+def serie():
+    return render_template("serie.html")
+
+@app.route("/Videojuegos")
+def videojuegos():
+    return render_template("videojuegos.html")
+
+@app.route("/Registrarse")
+def registrarse():
+    return render_template("registrarse.html")
+
+
+
+
+
 # http://127.0.0.1:8000  para ir rápido y solo copiar y pegar xdxd
 if __name__ == "__main__":
     app.run(host='127.0.0.1', port=8000, debug=True)
