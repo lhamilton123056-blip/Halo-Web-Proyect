@@ -6,14 +6,14 @@
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title>Joseph Morgan</title>
    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-   <link rel="stylesheet" href="../../CSS/Personajes_individuales/d_act.css">
+   <link rel="stylesheet" href="../../static/CSS/Personajes_individuales/d_act.css">
    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,30
    0;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:
    wght@700;800;900&display=swap" rel="stylesheet">
 </head>
 
 <body class="body1">
-  <script src="../../JSS/temporada2.js"></script>
+  <script src="../../static/JSS/temporada2.js"></script>
     <div class="centrado" id="onload">
       <div class="container_loading">
          <div class="cubo">
@@ -36,11 +36,11 @@
 <br>
 <br>
 <div class="contenedor">
-   <a href="../personajes.html" class="btn btn-4">Regresar</a>
+   <a href="{{ url_for('personajes') }}" class="btn btn-4">Regresar</a>
 </div>
 
 <div class="wrapper">
-   <img src="../../actores/jagif.gif" class="gifx">
+   <img src="../../static/actores/jagif.gif" class="gifx">
    <div class="text-box">
       
       <h2>Joseph Morgan</h2>
