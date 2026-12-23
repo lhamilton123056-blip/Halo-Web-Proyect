@@ -14,39 +14,9 @@
 
 <body class="body1">
   <script src="../static/JSS/index.js"></script>
-    <div class="centrado" id="onload">
-      <div class="container_loading">
-         <div class="cubo">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-         </div>
-            <div class="loading">
-               <div>
-                  <h1 class="loadingmensaje">Loading</h1>
-                  <p class="puntos">. . .</p>
-               </div>
-            </div>
-      </div>
-   </div> 
-
-   <header>
-      <div class="logo">
-         <img src="../static/imagenes/titulo.jpg" alt="">
-          <!-- <img src="imagenes/titulo.jpg" alt=""> -->
-      </div>
-      <nav>
-          <a href="{{ url_for('principal') }}" class="nav-link" >Principal</a>
-          <a href="{{ url_for('serie') }}" class="nav-link" >Serie</a>
-          <a href="{{ url_for('videojuegos') }}" class="nav-link" >Videojuegos</a>
-          <a href="{{ url_for('registrarse') }}">
-              <button type="button" class="boton">Registrarse</button>
-            </a>
-      </nav>
-    </header>
+    {% extends "layouts/navegador.html" %}
+    {% block content %}
+    {% endblock %}
 
    
     <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
