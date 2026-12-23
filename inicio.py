@@ -9,7 +9,10 @@ app = flask.Flask(__name__)
 def home():
     return render_template("index.html")
 
-
+# Menu
+@app.route("/Layout")
+def layout():
+    return render_template("layouts/navegador.html.html")
 #HTML layouts
 @app.route("/Principal")
 def principal():

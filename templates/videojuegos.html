@@ -13,41 +13,9 @@
 <body class="bodyv">
     <script src="videojuegos.js"></script>
 
-    <!-- Design cube loading-->
-    <div class="centrado" id="onload">
-        <div class="container_loading">
-            <div class="cubo">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-                <div class="loading">
-                    <div>
-                    <h1 class="loadingmensaje">Loading</h1>
-                    <p class="puntos">. . .</p>
-                    </div>
-                </div>
-        </div>
-    </div> 
-
-    <header>
-        <div class="logo">
-            <img src="../imagenes/titulo.jpg" alt="">
-        </div>
-        <nav>
-            <a href="index.html" class="nav-link" >Menu</a>
-            <a href="principal.html" class="nav-link" >Principal</a>
-            <a href="serie.html" class="nav-link" >Serie</a>
-            <a href="videojuegos.html" class="nav-link" >Videojuegos</a>
-            
-            <a href="registrarse.html">
-                <button type="button" class="boton">Registrarse</button>
-            </a>
-        </nav>
-    </header>
+    {% extends "layouts/navegador.html" %}
+    {% block content %}
+    {% endblock %}
 
     <br><br>
 
