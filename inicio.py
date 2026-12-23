@@ -9,6 +9,6 @@ app = flask.Flask(__name__)
 def home():
     return render_template("index.html")
 
-# http://127.0.0.1:5500  para ir rápido y solo copiar y pegar xdxd
+# http://127.0.0.1:8000  para ir rápido y solo copiar y pegar xdxd
 if __name__ == "__main__":
-    app.run(app, host='127.0.0.1', port=5500, debug=True)
+    app.run(host='127.0.0.1', port=8000, debug=True)
