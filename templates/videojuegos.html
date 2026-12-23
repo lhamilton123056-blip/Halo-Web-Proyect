@@ -7,22 +7,20 @@
    <title>Videojuegos</title>
    <script src="https://kit.fontawesome.com/a2c653daa5.js"
    crossorigin="anonymous"></script>
-   <link rel="stylesheet" href="../CSS/videojuegos.css">
+   <link rel="stylesheet" href="../static/CSS/videojuegos.css">
 </head>
 
 <body class="bodyv">
-    <script src="videojuegos.js"></script>
-
     {% extends "layouts/navegador.html" %}
     {% block content %}
-    {% endblock %}
-
+    <script src="../static/JSS/videojuegos.js"></script>
+    
     <br><br>
-
+    
     <section class="container1">
         <h2 class="neon-text">Videojuegos</h2>
     </section>
-
+    
     <body>
         <div class="contenedor">
             <a href="descripciones.html" class="btn btn-3">Descripciones 
@@ -32,52 +30,52 @@
     </body>
 
     <br><br>
-
+    
     <div class="content-all">
         <div class="content-carrousel">
-            <figure><img src="../i_juegos/h1.jpg" ></figure>
-            <figure><img src="../i_juegos/h14.jpg" ></figure>
-            <figure><img src="../i_juegos/h3.jpg" ></figure>
-            <figure><img src="../i_juegos/h4.jpg" ></figure>
-            <figure><img src="../i_juegos/h5.jpg" ></figure>
-            <figure><img src="../i_juegos/h6.jpg" ></figure>
-            <figure><img src="../i_juegos/h7.jpg" ></figure>
-            <figure><img src="../i_juegos/h8.jpg" ></figure>
-            <figure><img src="../i_juegos/halo_5.jpg" ></figure>
-            <figure><img src="../i_juegos/h10.jpg" ></figure>
+            <figure><img src="../static/i_juegos/h1.jpg" ></figure>
+            <figure><img src="../static/i_juegos/h14.jpg" ></figure>
+            <figure><img src="../static/i_juegos/h3.jpg" ></figure>
+            <figure><img src="../static/i_juegos/h4.jpg" ></figure>
+            <figure><img src="../static/i_juegos/h5.jpg" ></figure>
+            <figure><img src="../static/i_juegos/h6.jpg" ></figure>
+            <figure><img src="../static/i_juegos/h7.jpg" ></figure>
+            <figure><img src="../static/i_juegos/h8.jpg" ></figure>
+            <figure><img src="../static/i_juegos/halo_5.jpg" ></figure>
+            <figure><img src="../static/i_juegos/h10.jpg" ></figure>
         </div>
     </div>
     <div><br><br></div>
-
-   <section class="t1">
-    <h2 class="neon1">Plataformas donde jugar</h2>
-  </section>
-
-  <div><br><br></div>
-
-  <div class="xdd">
+    
+    <section class="t1">
+        <h2 class="neon1">Plataformas donde jugar</h2>
+    </section>
+    
+    <div><br><br></div>
+    
+    <div class="xdd">
         <div class="container">
-                <div class="box">
+            <div class="box">
                     <div class="card" style="--i:1">
-                        <div class="imgbx"><img src="../i_box/xboxs.jpg"></div>
+                        <div class="imgbx"><img src="../static/i_box/xboxs.jpg"></div>
                         <h2>Xbox series S|X <br><span>Consola</span></h2> 
                     </div>
                     <div class="card" style="--i:2">
-                        <div class="imgbx"><img src="../i_box/pc.jpg"></div>
+                        <div class="imgbx"><img src="../static/i_box/pc.jpg"></div>
                         <h2>PC <br><span>Comodas para jugar xdd</span></h2> 
                     </div>
                     <div class="card" style="--i:3">
-                        <div class="imgbx"><img src="../i_box/steam.jpg"></div>
+                        <div class="imgbx"><img src="../static/i_box/steam.jpg"></div>
                         <h2>Steam<br><span>plataforma</span></h2> 
                     </div>
                     <div class="card" style="--i:4">
-                        <div class="imgbx"><img src="../i_box/xpass.jpg"></div>
+                        <div class="imgbx"><img src="../static/i_box/xpass.jpg"></div>
                         <h2>Xbox gamepass <br><span>plataforma</span></h2> 
                     </div>
                 </div>
             
-        </div>
-
+            </div>
+            
         <div class="btns">
             <div class="prev"></div>
             <div class="next"></div>
@@ -92,7 +90,7 @@
             <div class="wave" id="wave3"></div>
             <div class="wave" id="wave4"></div>
         </div>
-
+        
         <ul class="social-icons">
             <li>
                 <a href="#"><i class="fa-brands fa-github"></i></a>
@@ -107,7 +105,7 @@
                 <a href="#"><i class="fa-brands fa-instagram"></i></a>
             </li>
         </ul>
-
+        
         <ul class="menuf">
             <li>
                 <a href="index.html">Menu</a>
@@ -120,31 +118,32 @@
 
         <p>Creado por @Olivares Aranda Jose Leonardo </p>
     </footer>
-
+    
     <script>
         let prev = document.querySelector('.prev');
         let next = document.querySelector('.next');
         let box = document.querySelector('.box');
         let degree = 0;
-
+        
         prev.addEventListener('click', function(){
             degree -= 90; // Cambia el ángulo en sentido contrario para retroceder
             box.style.transform = `perspective(1000px) rotateY(${degree}deg)`; // Establece completamente el estilo de transformación
         });
-
+        
         next.addEventListener('click', function(){
             degree += 90;
             box.style.transform = `perspective(1000px) rotateY(${degree}deg)`;
         });
-    </script>
+        </script>
 
     <div><br><br><br><br><br><br><br></div>
+    {% endblock %}  
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
-    <script src="../JSS/videojuegos.js"></script>
+    <script src="../static/JSS/videojuegos.js"></script>
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
 
-    
+
  </body>
  </html> 

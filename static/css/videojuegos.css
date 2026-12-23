@@ -1,4 +1,3 @@
-/*Cube design*/
 .cubo, .loading {
     display: flex;
     justify-content: center;
@@ -45,7 +44,10 @@
     0%{transform: rotateY(0deg)rotateX(0deg);}
     50%{transform: rotateY(360deg)rotateX(360deg);}
     100%{transform: rotateY(0deg)rotateX(0deg);}
+
 }
+
+
 .centrado {
     background-color: black;
     height: 100vh;
@@ -62,14 +64,20 @@
     font-size: 18px;
 }
 
-/*HTML*/
+
+
+
 @import url("https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css");
+
+
 .bodyv {
     background: black;
     background-size: cover;
     background-position: center;   
     color:rgb(250, 184, 184);
 }
+
+
 
 .bodyv{
     font-family: sans-serif;
@@ -162,8 +170,7 @@ nav a:hover{
         background-position: 200px 440px;
     }
 }
-
-/*Containers carrusel*/
+/* -------------------------------------------------------------------------------------------------------------- */
 *{
     margin: 0;
     padding: 0;
@@ -180,7 +187,7 @@ nav a:hover{
 .content-carrousel{
     width: 100%;
     position: absolute;
-    animation: rotar 10s infinite linear;
+    animation: rotar-carrousel 10s infinite linear;
     transform-style:preserve-3d ;
 
 }
@@ -253,7 +260,7 @@ nav a:hover{
     transition: all 300ms;
 }
 
-@keyframes rotar {
+@keyframes rotar-carrousel {
     from{
         transform: rotateY(0deg);
     }to{
@@ -261,8 +268,17 @@ nav a:hover{
     }
 }
 
-/*Title containers*/
+
+
+
+
+
+
+
+/* --------------------------------------------------------------------------------------------------------- */
+
 @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:wght@700;800;900&display=swap");
+
 *{
     margin: 0;
     padding: 0;
@@ -315,6 +331,9 @@ nav a:hover{
     }
 }
 
+
+
+
 .container {
     display: flex;
     flex-wrap: wrap;
@@ -356,9 +375,10 @@ h2{
     color: rgb(161, 89, 209);
     text-shadow: 4px 4px 6px rgba(136, 195, 209, 0.164);
 }
-
-/*Contenedor and button*/
+/* ------------------------------------------------------------------------------------------------------------ */
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100&display=swap');
+
+
 
 :root{
     --color: #17a2ff;
@@ -438,8 +458,8 @@ h2{
         left: -10%; 
     }
 }
-
-/*Caja 3d*/
+/* ------------------------------------------------------------------------------------------------------------------- */
+/* caja 3d OMG*/
 @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:wght@700;800;900&display=swap");
 
 * {
@@ -582,7 +602,12 @@ h2{
     border-top: 3px solid #fff;
     border-right: 3px solid #fff;
 } 
-@media screen and (max-width: 1000px) {/*Responsive*/
+
+
+
+
+
+@media screen and (max-width: 1000px) {
     /* .container {
         flex-direction: column;
         align-items: center;
@@ -620,7 +645,6 @@ h2{
     }
 }
 
-/*Footer*/
 *{
     box-sizing: border-box;
 }
@@ -709,6 +733,7 @@ footer .wave{
     }
 }
 
+
 @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Montserrat:wght@700;800;900&display=swap");
 
 *{
@@ -755,3 +780,11 @@ footer .wave{
         text-align: center;
     }
 }
+
+
+
+
+
+
+
+

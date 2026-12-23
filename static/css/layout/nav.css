@@ -39,13 +39,13 @@
 .loading{
     height: 40%;
 }
-
 @keyframes rotar{
     0%{transform: rotateY(0deg)rotateX(0deg);}
     50%{transform: rotateY(360deg)rotateX(360deg);}
     100%{transform: rotateY(0deg)rotateX(0deg);}
-
+    
 }
+    
 .bp{
     /* overflow:hidden; */
     width: 100%;
@@ -175,4 +175,4 @@ nav a:hover{
     100%{
         background-position: 200px 440px;
     }
-}
+} 
