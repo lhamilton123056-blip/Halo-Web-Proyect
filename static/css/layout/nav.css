@@ -135,16 +135,16 @@ nav a:hover{
 }
 
 .boton{
-    width: 205px;
-    height: 80px;
+    width: 190px;
+    height: 60px;
     cursor: pointer;
     color: white;
-    font-size: 24px;
-    border-radius: 16px;
+    font-size: 20px;
+    border-radius: 14px;
     border: none;
     outline: none;
     position: relative;
-    background-color: #125892;
+    background-color: #0d3352;
     text-transform: uppercase;
   
 }
