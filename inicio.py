@@ -13,6 +13,8 @@ def home():
 @app.route("/Layout")
 def layout():
     return render_template("layouts/navegador.html.html")
+
+
 #HTML layouts
 @app.route("/Principal")
 def principal():
@@ -30,7 +32,9 @@ def videojuegos():
 def registrarse():
     return render_template("registrarse.html")
 
-
+@app.route("/descripciones")
+def descripciones():
+    return render_template("descripciones.html")
 
 # personajes y actores
 @app.route("/Personajes")
