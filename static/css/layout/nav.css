@@ -96,7 +96,7 @@ a{
 header{
     display: flex;
     height: 20%;
-    background-color: rgba(255, 127, 80, 0);
+    background-color: rgba(0, 0, 0, 0.562);
     justify-content: space-between;
     align-items: center;
     padding: 20px;
