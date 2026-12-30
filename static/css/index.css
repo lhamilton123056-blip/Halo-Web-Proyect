@@ -1,9 +1,34 @@
-/* ------------------------------------------------------------------------------------------------------- */
-.body1{
-    overflow: hidden;
-    height: 120vh;
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    position: relative;
+    background: #080808;
+    overflow-x: hidden;
+}
+
+/* Video de fondo */
+.video-fondo {
+    position: fixed;
+    top: 0;
+    left: 0;
+
     width: 100%;
-    background-image: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url(../imagenes/fondo1.jpg) !important;
-    background-size: cover;
-    background-position: center;
+    height: 100%;
+
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* Oscurecimiento del video */
+.overlay-fondo {
+    position: fixed;
+    inset: 0;
+
+    background: rgba(0, 0, 0, 0.103);
+
+    z-index: -1;
+    pointer-events: none;
 }
