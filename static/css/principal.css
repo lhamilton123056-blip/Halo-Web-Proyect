@@ -254,64 +254,82 @@ body{
 }
 
 .containerimg {
-    position: relative;
-    max-width: 1100px;
-    margin: auto; 
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    padding: 30px;
-    margin-top: -5%;
-    
+    max-width: 1000px;
+    margin: auto;
+    padding: 5px;
+
+    columns: 3;
+    column-gap: 0px;
 }
 
 .containerimg .card {
-    width: 100%; /* Cambiamos el ancho a 100% para que se ajuste al tamaño del contenedor */
-    max-width: 308px; /* Se añade un máximo de ancho para las tarjetas */
-    position: relative;
-    height: auto; /* Se cambia la altura a automática */
+    width: 100%;
+    max-width: 308px;
+
+    display: inline-block;
+    margin: 0 0 5px;
+
+    padding: 6px;
     background: rgba(44, 44, 44, 0.562);
-    margin:  5px;
-    padding: 20px 15px;
-    display: flex;
-    flex-direction: column;
-    box-shadow: 0 5px 20px rgba(48, 48, 48, 0.158);
-    transition: 0.3s ease-in-out;
-    margin-top: 5%;
-    
-    border-radius: 20px;
+    border-radius: 12px;
+
+    break-inside: avoid;
+    box-shadow: 0 5px 12px rgba(48, 48, 48, 0.158);
 }
-.containerimg .card p, h2{
-    color: white;
-}
+
 .containerimg .card .imgBx {
-    width: 100%; /* Cambiamos el ancho a 100% para que se ajuste al tamaño del contenedor */
-    height: auto; /* Se cambia la altura a automática */
+    width: 100%;
     position: relative;
-    box-shadow: 0 5px 20px rgba(46, 16, 95, 0.2);
+    overflow: hidden;
     border-radius: 20px;
-    color: rgba(40, 84, 141, 0.829);
 }
 
 .containerimg .card .imgBx img {
-    max-width: 100%; /* Establecemos el ancho máximo de la imagen al 100% */
-    height: auto; /* Se cambia la altura a automática */
+    width: 100%;
+    height: auto;
+    display: block;
     border-radius: 10px;
+    transition: transform 0.3s ease;
 }
 
-.imgBx:hover img {
-    transform: scale(1.1);
+.containerimg .card .imgBx:hover img {
+    transform: scale(1.05);
 }
 
-/* Media query para pantallas más pequeñas */
-@media only screen and (max-width: 768px) {
+.containerimg .card p,
+.containerimg .card h2 {
+    text-align: center;
+    color: white;
+}
+.containerimg .card p{
+    font-size: 13px;
+}
+/* Tablet */
+@media (max-width: 900px) {
+    .containerimg {
+        columns: 2;
+        column-gap: 15px;
+        padding: 15px;
+    }
+
     .containerimg .card {
-        width: 100%; /* Cambiamos el ancho a 100% para que se ajuste al tamaño del contenedor */
-        max-width: none; /* Quitamos el máximo de ancho para que las tarjetas se expandan completamente */
+        margin-bottom: 15px;
+        padding: 8px;
     }
 }
 
+/* Celular */
+@media (max-width: 600px) {
+    .containerimg {
+        columns: 1;
+        padding: 15px;
+    }
+
+    .containerimg .card {
+        width: 100%;
+        max-width: none;
+    }
+}
 /* --------------------------------------------------------------------------------------------------------------- */
 /* footer  */
 *{
