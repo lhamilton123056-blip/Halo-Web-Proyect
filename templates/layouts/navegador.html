@@ -52,7 +52,7 @@
 
     {% block content %} 
     {% endblock %} 
-    
+
    <footer>
       <div class="waves">
             <div class="wave" id="wave1"></div>
@@ -63,7 +63,7 @@
 
       <ul class="social-icons">
             <li>
-               <a href="#"><i class="fa-brands fa-github"></i></a>
+               <a href="https://github.com/lhamilton123056-blip"><i class="fa-brands fa-github"></i></a>
             </li>
             <li>
                <a href="#"><i class="fa-solid fa-envelope"></i></a>
@@ -78,14 +78,14 @@
 
       <ul class="menuf">
             <li>
-               <a href="index.html">Menu</a>
-               <a href="principal.html">principal</a>
-               <a href="serie.html">serie</a>
-               <a href="videojuegos.html">videojuegos</a>
-               <a href="registrarse.html">registrarse</a>
+               <a href="{{ url_for('home') }}">Menu</a>
+               <a href="{{ url_for('principal') }}">principal</a>
+               <a href="{{ url_for('serie') }}">serie</a>
+               <a href="{{ url_for('videojuegos') }}">videojuegos</a>
+               <a href="{{ url_for('registrarse') }}">registrarse</a>
             </li>
       </ul>
-            <p>Creado por @Olivares Aranda Jose Leonardo </p>
+            <p>Created by @Olivares Aranda Jose Leonardo </p>
    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
