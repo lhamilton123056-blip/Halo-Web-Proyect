@@ -57,7 +57,7 @@
 
 .subtitulo{
     font-family: Arial;
-    color: rgb(111, 110, 168);
+    color: rgb(0, 0, 0);
     font-size: 23px;
     text-align: center;
     text-shadow: 2px 2px 4px rgb(102, 89, 89); 
@@ -77,8 +77,8 @@
 }
 .section{
     background-image: linear-gradient(135deg,
-          #0e5661, #505488, #2F3F80, #4e2358,
-          #5a489485, #3e2f5a,#000000);
+          #393a3b, #353536, #30427a, #4485da81,
+          #374d9485, #343435,#3a393b);
     background-size: 500%;
     animation: fanimado 10s infinite;
     /* display: flex; */
@@ -92,7 +92,7 @@
     margin-left: 20px;
     border-radius: 20px;
     box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
-    color: rgb(127, 223, 223);
+    color: rgb(255, 255, 255);
     text-shadow:4px 4px 6px rgb(0, 0, 0);
 }
 @keyframes fanimado {
@@ -140,7 +140,7 @@
 }
 
 h1{
-    color: rgba(230, 137, 230, 0.541);
+    color: rgb(255, 255, 255);
     text-shadow:4px 4px 6px rgba(0, 0, 0, 0.5);
 }
 
@@ -163,7 +163,7 @@ h1{
 }
 
 .contenedor{
-    padding: 3% 7%;
+    padding: 2% 5%;
     /* display: flex; */
     /* margin-right: 10%; */
     gap: 10px;
@@ -191,8 +191,8 @@ h1{
     height: 100%;
     left: 0;
     top: 0;
-    background-image: linear-gradient(90deg, rgba(51, 79, 156, 0.589), 
-    rgb(47, 93, 163), rgb(21, 131, 103), rgb(178, 73, 182), rgb(79, 11, 124));
+    background-image: linear-gradient(90deg, rgba(38, 134, 179, 0.747), 
+    rgba(45, 104, 194, 0.815), rgb(21, 131, 103), rgb(85, 49, 153), rgb(79, 11, 124));
     background-size: 300%;
     border-radius: 5px;
     transition: all 0.6s ease;
