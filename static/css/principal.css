@@ -293,7 +293,7 @@ body{
 }
 
 .containerimg .card .imgBx:hover img {
-    transform: scale(1.05);
+    transform: scale(1.01);
 }
 
 .containerimg .card p,
@@ -307,9 +307,9 @@ body{
 /* Tablet */
 @media (max-width: 900px) {
     .containerimg {
-        columns: 2;
-        column-gap: 15px;
-        padding: 15px;
+        columns: 3;
+        column-gap: 5px;
+        padding: 5px;
     }
 
     .containerimg .card {
